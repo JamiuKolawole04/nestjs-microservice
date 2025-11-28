@@ -5,4 +5,4 @@ async function bootstrap() {
   const app = await NestFactory.create(LoggingServiceModule);
   await app.listen(process.env.port ?? 3002);
 }
-bootstrap();
+void bootstrap();
