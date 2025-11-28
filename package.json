@@ -70,5 +70,6 @@
     "roots": [
       "<rootDir>/apps/"
     ]
-  }
+  },
+  "packageManager": "yarn@4.12.0"
 }
