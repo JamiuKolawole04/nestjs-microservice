@@ -2,6 +2,7 @@ import { Controller, Get } from '@nestjs/common';
 import { MessagePattern } from '@nestjs/microservices';
 
 import { RiderService } from './rider.service';
+import { GetRiderByIdDto } from './dto/rider.dto';
 
 @Controller()
 export class RiderController {
@@ -14,7 +15,7 @@ export class RiderController {
 
   // @Get()
   @MessagePattern({ cmd: 'get-rider' })
-  getRiderById(data: { id: string }) {
+  getRiderById(data: GetRiderByIdDto) {
     return {
       _id: data.id,
       firstNmae: 'Jane',
