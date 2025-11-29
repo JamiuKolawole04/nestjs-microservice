@@ -1,7 +1,15 @@
-import { IsNotEmpty, isNumber } from 'class-validator';
+import { IsNotEmpty, IsNumber, IsString } from 'class-validator';
 
-export class CreateCoordinatesDto {
+export class CreateCoordinateDto {
   @IsNotEmpty()
-  @isNumber()
+  @IsNumber()
+  lat: number;
+
+  @IsNotEmpty()
+  @IsNumber()
   lng: number;
+
+  @IsNotEmpty()
+  @IsString()
+  rider: string;
 }
