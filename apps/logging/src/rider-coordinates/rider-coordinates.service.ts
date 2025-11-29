@@ -16,4 +16,10 @@ export class RiderCoordinatesService {
       await this.riderCoordinateModel.create(createCoordinateDto);
     return coordinate;
   }
+
+  async getCoordinates() {
+    const coordinates = await this.riderCoordinateModel.find();
+
+    return coordinates;
+  }
 }

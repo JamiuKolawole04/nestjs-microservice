@@ -20,4 +20,11 @@ export class RiderCoordinatesController {
 
     return coordinate;
   }
+
+  @Get()
+  async getRiderCoordinates() {
+    const coordinates = await this.riderCoordinatesService.getCoordinates();
+
+    return coordinates;
+  }
 }
