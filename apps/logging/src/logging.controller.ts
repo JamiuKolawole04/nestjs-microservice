@@ -1,7 +1,7 @@
 import { Controller, Get } from '@nestjs/common';
 import { LoggingService } from './logging.service';
 
-@Controller()
+@Controller('health')
 export class LoggingController {
   constructor(private readonly loggingService: LoggingService) {}
 
